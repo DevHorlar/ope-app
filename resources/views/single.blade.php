@@ -16,15 +16,15 @@
         <!-- CSS Libraries -->
         <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" rel="stylesheet">
         <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
-        <link href="lib/flaticon/font/flaticon.css" rel="stylesheet"> 
-        <link href="lib/animate/animate.min.css" rel="stylesheet">
-        <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
-        <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
-        <link href="lib/slick/slick.css" rel="stylesheet">
-        <link href="lib/slick/slick-theme.css" rel="stylesheet">
+        <link href="{{ asset('lib/flaticon/font/flaticon.css') }}" rel="stylesheet">
+        <link href="{{ asset('lib/animate/animate.min.css') }}" rel="stylesheet">
+        <link href="{{ asset('lib/owlcarousel/assets/owl.carousel.min.css') }}" rel="stylesheet">
+        <link href="{{ asset('lib/lightbox/css/lightbox.min.css') }}" rel="stylesheet">
+        <link href="{{ asset('lib/slick/slick.css') }}" rel="stylesheet">
+        <link href="{{ asset('lib/slick/slick-theme.css') }}" rel="stylesheet">
 
         <!-- Template Stylesheet -->
-        <link href="css/style.css" rel="stylesheet">
+        <link href="{{ asset('css/style.css') }}" rel="stylesheet">
     </head>
 
     <body>
@@ -256,7 +256,7 @@
                                                 <h3><a href="">Josh Dunn</a></h3>
                                                 <span>01 Jan 2045 at 12:00pm</span>
                                                 <p>
-                                                    Lorem ipsum dolor sit amet elit. Integer lorem augue purus mollis sapien, non eros leo in nunc. Donec a nulla vel turpis tempor ac vel justo. In hac platea dictumst. 
+                                                    Lorem ipsum dolor sit amet elit. Integer lorem augue purus mollis sapien, non eros leo in nunc. Donec a nulla vel turpis tempor ac vel justo. In hac platea dictumst.
                                                 </p>
                                                 <a class="btn" href="">Reply</a>
                                             </div>
@@ -271,7 +271,7 @@
                                                 <h3><a href="">Josh Dunn</a></h3>
                                                 <p><span>01 Jan 2045 at 12:00pm</span></p>
                                                 <p>
-                                                    Lorem ipsum dolor sit amet elit. Integer lorem augue purus mollis sapien, non eros leo in nunc. Donec a nulla vel turpis tempor ac vel justo. In hac platea dictumst. 
+                                                    Lorem ipsum dolor sit amet elit. Integer lorem augue purus mollis sapien, non eros leo in nunc. Donec a nulla vel turpis tempor ac vel justo. In hac platea dictumst.
                                                 </p>
                                                 <a class="btn" href="">Reply</a>
                                             </div>
@@ -286,7 +286,7 @@
                                                         <h3><a href="">Josh Dunn</a></h3>
                                                         <p><span>01 Jan 2045 at 12:00pm</span></p>
                                                         <p>
-                                                            Lorem ipsum dolor sit amet elit. Integer lorem augue purus mollis sapien, non eros leo in nunc. Donec a nulla vel turpis tempor ac vel justo. In hac platea dictumst. 
+                                                            Lorem ipsum dolor sit amet elit. Integer lorem augue purus mollis sapien, non eros leo in nunc. Donec a nulla vel turpis tempor ac vel justo. In hac platea dictumst.
                                                         </p>
                                                         <a class="btn" href="">Reply</a>
                                                     </div>
@@ -664,7 +664,7 @@
                     </div>
                 </div>
             </div>
-            <!-- Single Post End-->   
+            <!-- Single Post End-->
 
 
             <!-- Footer Start -->
@@ -734,7 +734,7 @@
                         <div class="col-md-6">
                             <p>&copy; <a href="#">Your Site Name</a>, All Right Reserved.</p>
                         </div>
-						
+
 						<!--/*** This template is free as long as you keep the footer author’s credit link/attribution link/backlink. If you'd like to use the template without the footer author’s credit link/attribution link/backlink, you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". Thank you for your support. ***/-->
                         <div class="col-md-6">
                             <p>Designed By <a href="https://htmlcodex.com">HTML Codex</a></p>
